@@ -25,3 +25,24 @@ dist-ssr
 
 # Local resume files and build artifacts
 resume/
+
+# Local AI agent tooling, sandboxes & scratchpads
+.agents/
+.clinerules
+.goose/
+.goosehints
+.gooseignore
+.sandboxes/
+.venv/
+__pycache__/
+*.pyc
+ACTIVE_TASK.md
+GEMINI.md
+ORIGINAL_REQUEST.md
+PROJECT_CONTEXT.md
+teamwork_projects/
+
+# Local utility scripts
+scripts/*.py
+scripts/quota.bat
+scripts/utilities/
